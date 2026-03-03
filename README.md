@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Isaro Deborah 👋
 
-<!--
-**deborahisaro/deborahisaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer, 2D Print Designer & Robotics Builder based in Rwanda 🇷🇼
 
-Here are some ideas to get you started:
+I build clean web interfaces, create bold print designs, and bring ideas to life
+through hardware. Currently sharpening my skills at New Generation Academy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Web Tech Stack
+- HTML, CSS, JavaScript
+- React, Tailwind CSS
+- Node.js, Express, MongoDB
+
+## 🎨 Design
+- 2D Print Design
+- UI/UX with Figma
+
+## 🤖 Robotics
+- Hardware building & prototyping
+- Bringing physical ideas to life
+
+## 📫 Connect with me
+- GitHub: [@deborahisaro](https://github.com/deborahisaro)
+
+---
+⚡ *"I don't just build for screens — I build for the real world too."*
